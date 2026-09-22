@@ -4,6 +4,9 @@ Aplicação React + Mantine UI desenvolvida para a disciplina de Desenvolvimento
 A própria apresentação sobre a biblioteca Mantine foi construída usando a biblioteca,
 no lugar de slides tradicionais.
 
+<img width="1919" height="946" alt="image" src="https://github.com/user-attachments/assets/a8d05f56-d534-4d5e-81b4-a125ad4f7c08" />
+
+
 ## Como executar
 
 Pré-requisitos: [Node.js](https://nodejs.org) 18 ou superior instalado.
